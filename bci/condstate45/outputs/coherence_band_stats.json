@@ -1,0 +1,1835 @@
+{
+  "_calibration": {
+    "poisson_N680_99Hz": {
+      "target": 1.0,
+      "band_mean": {
+        "0.2-2 Hz": 1.065,
+        "2-20 Hz": 0.996,
+        "20-100 Hz": 1.001,
+        "100-250 Hz": 0.995
+      }
+    },
+    "poisson_N96_26Hz": {
+      "target": 1.0,
+      "band_mean": {
+        "0.2-2 Hz": 1.025,
+        "2-20 Hz": 0.985,
+        "20-100 Hz": 0.988,
+        "100-250 Hz": 1.001
+      }
+    },
+    "fullsync_N680": {
+      "target": 680.0,
+      "band_mean": {
+        "0.2-2 Hz": 702.687,
+        "2-20 Hz": 666.81,
+        "20-100 Hz": 682.539,
+        "100-250 Hz": 680.418
+      }
+    }
+  },
+  "qlock·62": {
+    "ALPN": {
+      "n_spikes": 3990606,
+      "resolvable": true,
+      "mean_rate_hz": 19.7594,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 1.925,
+          "median": 1.55,
+          "max": 5.792,
+          "f_at_max_hz": 0.2
+        },
+        "2-20 Hz": {
+          "mean": 0.575,
+          "median": 0.522,
+          "max": 1.175,
+          "f_at_max_hz": 2.9
+        },
+        "20-100 Hz": {
+          "mean": 0.53,
+          "median": 0.491,
+          "max": 1.046,
+          "f_at_max_hz": 98.7
+        },
+        "100-250 Hz": {
+          "mean": 1.02,
+          "median": 0.898,
+          "max": 38.289,
+          "f_at_max_hz": 142.9
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.891,
+        "4-8": 0.683,
+        "8-13": 0.526,
+        "13-20": 0.457
+      },
+      "inband_power_factor": 0.575,
+      "inband_gain_sqrt": 0.758,
+      "poisson_ref_inband": 1.024,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 285.7,
+          "s_n": 45.9,
+          "grid_period_steps": "7"
+        },
+        {
+          "f_hz": 142.9,
+          "s_n": 38.3,
+          "grid_period_steps": "14"
+        },
+        {
+          "f_hz": 333.3,
+          "s_n": 28.4,
+          "grid_period_steps": "6"
+        },
+        {
+          "f_hz": 428.6,
+          "s_n": 21.0,
+          "grid_period_steps": "14/3"
+        }
+      ]
+    },
+    "Kenyon_Cell": {
+      "n_spikes": 610,
+      "resolvable": false
+    },
+    "MBON": {
+      "n_spikes": 384,
+      "resolvable": false
+    },
+    "DAN": {
+      "n_spikes": 17,
+      "resolvable": false
+    },
+    "_scalp": {
+      "band_fraction": {
+        "0.2-2 Hz": 0.016,
+        "2-20 Hz": 0.0975,
+        "20-100 Hz": 0.2169,
+        "100-250 Hz": 0.6696
+      },
+      "band_rms_uv": {
+        "0.2-2 Hz": 0.0012,
+        "2-20 Hz": 0.003,
+        "20-100 Hz": 0.0044,
+        "100-250 Hz": 0.0078
+      }
+    }
+  },
+  "qlock·63": {
+    "ALPN": {
+      "n_spikes": 3987900,
+      "resolvable": true,
+      "mean_rate_hz": 19.746,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 1.789,
+          "median": 1.482,
+          "max": 4.631,
+          "f_at_max_hz": 0.2
+        },
+        "2-20 Hz": {
+          "mean": 0.589,
+          "median": 0.565,
+          "max": 1.231,
+          "f_at_max_hz": 2.1
+        },
+        "20-100 Hz": {
+          "mean": 0.522,
+          "median": 0.477,
+          "max": 1.03,
+          "f_at_max_hz": 89.1
+        },
+        "100-250 Hz": {
+          "mean": 0.99,
+          "median": 0.886,
+          "max": 28.256,
+          "f_at_max_hz": 142.9
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.843,
+        "4-8": 0.701,
+        "8-13": 0.56,
+        "13-20": 0.472
+      },
+      "inband_power_factor": 0.589,
+      "inband_gain_sqrt": 0.767,
+      "poisson_ref_inband": 0.986,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 428.6,
+          "s_n": 53.9,
+          "grid_period_steps": "14/3"
+        },
+        {
+          "f_hz": 333.3,
+          "s_n": 35.3,
+          "grid_period_steps": "6"
+        },
+        {
+          "f_hz": 142.9,
+          "s_n": 28.3,
+          "grid_period_steps": "14"
+        },
+        {
+          "f_hz": 285.7,
+          "s_n": 25.2,
+          "grid_period_steps": "7"
+        }
+      ]
+    },
+    "Kenyon_Cell": {
+      "n_spikes": 606,
+      "resolvable": false
+    },
+    "MBON": {
+      "n_spikes": 346,
+      "resolvable": false
+    },
+    "DAN": {
+      "n_spikes": 17,
+      "resolvable": false
+    },
+    "_scalp": {
+      "band_fraction": {
+        "0.2-2 Hz": 0.016,
+        "2-20 Hz": 0.0999,
+        "20-100 Hz": 0.2023,
+        "100-250 Hz": 0.6818
+      },
+      "band_rms_uv": {
+        "0.2-2 Hz": 0.0012,
+        "2-20 Hz": 0.0029,
+        "20-100 Hz": 0.0042,
+        "100-250 Hz": 0.0076
+      }
+    }
+  },
+  "hlock·62": {
+    "ALPN": {
+      "n_spikes": 19933773,
+      "resolvable": true,
+      "mean_rate_hz": 98.7016,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 2.2,
+          "median": 1.813,
+          "max": 5.093,
+          "f_at_max_hz": 0.2
+        },
+        "2-20 Hz": {
+          "mean": 0.324,
+          "median": 0.254,
+          "max": 1.073,
+          "f_at_max_hz": 2.0
+        },
+        "20-100 Hz": {
+          "mean": 0.115,
+          "median": 0.108,
+          "max": 0.229,
+          "f_at_max_hz": 99.1
+        },
+        "100-250 Hz": {
+          "mean": 0.622,
+          "median": 0.266,
+          "max": 232.64,
+          "f_at_max_hz": 200.0
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.777,
+        "4-8": 0.424,
+        "8-13": 0.272,
+        "13-20": 0.175
+      },
+      "inband_power_factor": 0.324,
+      "inband_gain_sqrt": 0.569,
+      "poisson_ref_inband": 0.997,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 333.3,
+          "s_n": 486.5,
+          "grid_period_steps": "6"
+        },
+        {
+          "f_hz": 200.0,
+          "s_n": 232.6,
+          "grid_period_steps": "10"
+        },
+        {
+          "f_hz": 400.0,
+          "s_n": 182.8,
+          "grid_period_steps": "5"
+        },
+        {
+          "f_hz": 285.7,
+          "s_n": 33.3,
+          "grid_period_steps": "7"
+        }
+      ]
+    },
+    "Kenyon_Cell": {
+      "n_spikes": 4737476,
+      "resolvable": true,
+      "mean_rate_hz": 3.9385,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 0.797,
+          "median": 0.808,
+          "max": 0.94,
+          "f_at_max_hz": 1.4
+        },
+        "2-20 Hz": {
+          "mean": 0.77,
+          "median": 0.773,
+          "max": 1.051,
+          "f_at_max_hz": 5.3
+        },
+        "20-100 Hz": {
+          "mean": 0.974,
+          "median": 0.981,
+          "max": 1.554,
+          "f_at_max_hz": 60.5
+        },
+        "100-250 Hz": {
+          "mean": 0.991,
+          "median": 0.986,
+          "max": 1.536,
+          "f_at_max_hz": 145.2
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.827,
+        "4-8": 0.799,
+        "8-13": 0.795,
+        "13-20": 0.718
+      },
+      "inband_power_factor": 0.77,
+      "inband_gain_sqrt": 0.877,
+      "poisson_ref_inband": 1.0,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 400.0,
+          "s_n": 29.2,
+          "grid_period_steps": "5"
+        },
+        {
+          "f_hz": 145.2,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 208.9,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 352.8,
+          "s_n": 1.4,
+          "grid_period_steps": "17/3"
+        }
+      ]
+    },
+    "MBON": {
+      "n_spikes": 193579,
+      "resolvable": true,
+      "mean_rate_hz": 6.7894,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 0.578,
+          "median": 0.571,
+          "max": 0.681,
+          "f_at_max_hz": 0.3
+        },
+        "2-20 Hz": {
+          "mean": 0.584,
+          "median": 0.579,
+          "max": 0.795,
+          "f_at_max_hz": 10.1
+        },
+        "20-100 Hz": {
+          "mean": 0.774,
+          "median": 0.762,
+          "max": 1.358,
+          "f_at_max_hz": 96.8
+        },
+        "100-250 Hz": {
+          "mean": 0.984,
+          "median": 0.963,
+          "max": 1.704,
+          "f_at_max_hz": 129.0
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.628,
+        "4-8": 0.577,
+        "8-13": 0.574,
+        "13-20": 0.582
+      },
+      "inband_power_factor": 0.584,
+      "inband_gain_sqrt": 0.764,
+      "poisson_ref_inband": 0.993,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 400.0,
+          "s_n": 3.3,
+          "grid_period_steps": "5"
+        },
+        {
+          "f_hz": 129.0,
+          "s_n": 1.7,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 147.7,
+          "s_n": 1.6,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 143.5,
+          "s_n": 1.6,
+          "grid_period_steps": null
+        }
+      ]
+    },
+    "DAN": {
+      "n_spikes": 33260,
+      "resolvable": true,
+      "mean_rate_hz": 0.3294,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 0.675,
+          "median": 0.668,
+          "max": 0.778,
+          "f_at_max_hz": 1.1
+        },
+        "2-20 Hz": {
+          "mean": 0.615,
+          "median": 0.612,
+          "max": 0.851,
+          "f_at_max_hz": 10.5
+        },
+        "20-100 Hz": {
+          "mean": 0.95,
+          "median": 0.935,
+          "max": 1.645,
+          "f_at_max_hz": 75.6
+        },
+        "100-250 Hz": {
+          "mean": 0.985,
+          "median": 0.983,
+          "max": 1.471,
+          "f_at_max_hz": 144.4
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.617,
+        "4-8": 0.616,
+        "8-13": 0.633,
+        "13-20": 0.6
+      },
+      "inband_power_factor": 0.615,
+      "inband_gain_sqrt": 0.784,
+      "poisson_ref_inband": 1.018,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 474.3,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 274.3,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 144.4,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 247.8,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        }
+      ]
+    },
+    "_scalp": {
+      "band_fraction": {
+        "0.2-2 Hz": 0.0374,
+        "2-20 Hz": 0.2491,
+        "20-100 Hz": 0.2799,
+        "100-250 Hz": 0.4335
+      },
+      "band_rms_uv": {
+        "0.2-2 Hz": 0.0028,
+        "2-20 Hz": 0.0071,
+        "20-100 Hz": 0.0075,
+        "100-250 Hz": 0.0094
+      }
+    }
+  },
+  "hlock·63": {
+    "ALPN": {
+      "n_spikes": 20010887,
+      "resolvable": true,
+      "mean_rate_hz": 99.0834,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 2.228,
+          "median": 1.689,
+          "max": 6.638,
+          "f_at_max_hz": 0.2
+        },
+        "2-20 Hz": {
+          "mean": 0.312,
+          "median": 0.232,
+          "max": 1.326,
+          "f_at_max_hz": 2.0
+        },
+        "20-100 Hz": {
+          "mean": 0.114,
+          "median": 0.109,
+          "max": 0.218,
+          "f_at_max_hz": 94.4
+        },
+        "100-250 Hz": {
+          "mean": 0.459,
+          "median": 0.266,
+          "max": 78.464,
+          "f_at_max_hz": 200.0
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.71,
+        "4-8": 0.431,
+        "8-13": 0.258,
+        "13-20": 0.169
+      },
+      "inband_power_factor": 0.312,
+      "inband_gain_sqrt": 0.559,
+      "poisson_ref_inband": 0.989,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 333.3,
+          "s_n": 143.7,
+          "grid_period_steps": "6"
+        },
+        {
+          "f_hz": 400.0,
+          "s_n": 109.4,
+          "grid_period_steps": "5"
+        },
+        {
+          "f_hz": 200.0,
+          "s_n": 78.5,
+          "grid_period_steps": "10"
+        },
+        {
+          "f_hz": 285.7,
+          "s_n": 24.3,
+          "grid_period_steps": "7"
+        }
+      ]
+    },
+    "Kenyon_Cell": {
+      "n_spikes": 4739315,
+      "resolvable": true,
+      "mean_rate_hz": 3.9401,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 0.893,
+          "median": 0.897,
+          "max": 1.23,
+          "f_at_max_hz": 1.1
+        },
+        "2-20 Hz": {
+          "mean": 0.747,
+          "median": 0.73,
+          "max": 1.014,
+          "f_at_max_hz": 12.3
+        },
+        "20-100 Hz": {
+          "mean": 0.974,
+          "median": 0.977,
+          "max": 1.575,
+          "f_at_max_hz": 66.1
+        },
+        "100-250 Hz": {
+          "mean": 0.993,
+          "median": 0.985,
+          "max": 1.517,
+          "f_at_max_hz": 156.3
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.779,
+        "4-8": 0.78,
+        "8-13": 0.719,
+        "13-20": 0.74
+      },
+      "inband_power_factor": 0.747,
+      "inband_gain_sqrt": 0.864,
+      "poisson_ref_inband": 0.978,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 400.0,
+          "s_n": 17.3,
+          "grid_period_steps": "5"
+        },
+        {
+          "f_hz": 156.3,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 423.1,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 446.1,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        }
+      ]
+    },
+    "MBON": {
+      "n_spikes": 192142,
+      "resolvable": true,
+      "mean_rate_hz": 6.739,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 0.613,
+          "median": 0.592,
+          "max": 0.819,
+          "f_at_max_hz": 0.6
+        },
+        "2-20 Hz": {
+          "mean": 0.583,
+          "median": 0.575,
+          "max": 0.846,
+          "f_at_max_hz": 10.3
+        },
+        "20-100 Hz": {
+          "mean": 0.769,
+          "median": 0.761,
+          "max": 1.312,
+          "f_at_max_hz": 92.3
+        },
+        "100-250 Hz": {
+          "mean": 0.981,
+          "median": 0.946,
+          "max": 1.742,
+          "f_at_max_hz": 140.0
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.589,
+        "4-8": 0.599,
+        "8-13": 0.57,
+        "13-20": 0.58
+      },
+      "inband_power_factor": 0.583,
+      "inband_gain_sqrt": 0.763,
+      "poisson_ref_inband": 1.01,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 400.0,
+          "s_n": 2.3,
+          "grid_period_steps": "5"
+        },
+        {
+          "f_hz": 140.0,
+          "s_n": 1.7,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 143.1,
+          "s_n": 1.7,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 200.0,
+          "s_n": 1.6,
+          "grid_period_steps": "10"
+        }
+      ]
+    },
+    "DAN": {
+      "n_spikes": 33472,
+      "resolvable": true,
+      "mean_rate_hz": 0.3315,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 0.698,
+          "median": 0.666,
+          "max": 0.941,
+          "f_at_max_hz": 1.0
+        },
+        "2-20 Hz": {
+          "mean": 0.621,
+          "median": 0.618,
+          "max": 0.861,
+          "f_at_max_hz": 3.9
+        },
+        "20-100 Hz": {
+          "mean": 0.964,
+          "median": 0.94,
+          "max": 1.833,
+          "f_at_max_hz": 66.5
+        },
+        "100-250 Hz": {
+          "mean": 1.0,
+          "median": 0.988,
+          "max": 1.59,
+          "f_at_max_hz": 226.0
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.654,
+        "4-8": 0.65,
+        "8-13": 0.585,
+        "13-20": 0.621
+      },
+      "inband_power_factor": 0.621,
+      "inband_gain_sqrt": 0.788,
+      "poisson_ref_inband": 1.001,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 400.0,
+          "s_n": 1.7,
+          "grid_period_steps": "5"
+        },
+        {
+          "f_hz": 226.0,
+          "s_n": 1.6,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 438.2,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 434.0,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        }
+      ]
+    },
+    "_scalp": {
+      "band_fraction": {
+        "0.2-2 Hz": 0.0334,
+        "2-20 Hz": 0.2213,
+        "20-100 Hz": 0.2699,
+        "100-250 Hz": 0.4755
+      },
+      "band_rms_uv": {
+        "0.2-2 Hz": 0.0027,
+        "2-20 Hz": 0.0069,
+        "20-100 Hz": 0.0076,
+        "100-250 Hz": 0.0101
+      }
+    }
+  },
+  "resid·62": {
+    "ALPN": {
+      "n_spikes": 19528960,
+      "resolvable": true,
+      "mean_rate_hz": 98.3529,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 2.295,
+          "median": 1.917,
+          "max": 6.378,
+          "f_at_max_hz": 0.2
+        },
+        "2-20 Hz": {
+          "mean": 0.289,
+          "median": 0.216,
+          "max": 1.13,
+          "f_at_max_hz": 2.1
+        },
+        "20-100 Hz": {
+          "mean": 0.108,
+          "median": 0.102,
+          "max": 0.223,
+          "f_at_max_hz": 99.9
+        },
+        "100-250 Hz": {
+          "mean": 3.505,
+          "median": 0.255,
+          "max": 3128.435,
+          "f_at_max_hz": 200.0
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.698,
+        "4-8": 0.398,
+        "8-13": 0.224,
+        "13-20": 0.157
+      },
+      "inband_power_factor": 0.289,
+      "inband_gain_sqrt": 0.538,
+      "poisson_ref_inband": 1.004,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 200.0,
+          "s_n": 3128.4,
+          "grid_period_steps": "10"
+        },
+        {
+          "f_hz": 400.0,
+          "s_n": 2418.8,
+          "grid_period_steps": "5"
+        },
+        {
+          "f_hz": 333.3,
+          "s_n": 485.3,
+          "grid_period_steps": "6"
+        },
+        {
+          "f_hz": 428.6,
+          "s_n": 31.7,
+          "grid_period_steps": "14/3"
+        }
+      ]
+    },
+    "Kenyon_Cell": {
+      "n_spikes": 20340523,
+      "resolvable": true,
+      "mean_rate_hz": 17.1998,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 0.593,
+          "median": 0.593,
+          "max": 0.731,
+          "f_at_max_hz": 1.4
+        },
+        "2-20 Hz": {
+          "mean": 0.6,
+          "median": 0.6,
+          "max": 0.807,
+          "f_at_max_hz": 8.3
+        },
+        "20-100 Hz": {
+          "mean": 0.915,
+          "median": 0.912,
+          "max": 1.654,
+          "f_at_max_hz": 79.5
+        },
+        "100-250 Hz": {
+          "mean": 0.988,
+          "median": 0.984,
+          "max": 1.604,
+          "f_at_max_hz": 129.4
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.621,
+        "4-8": 0.58,
+        "8-13": 0.61,
+        "13-20": 0.599
+      },
+      "inband_power_factor": 0.6,
+      "inband_gain_sqrt": 0.775,
+      "poisson_ref_inband": 0.988,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 400.0,
+          "s_n": 4.9,
+          "grid_period_steps": "5"
+        },
+        {
+          "f_hz": 129.4,
+          "s_n": 1.6,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 237.4,
+          "s_n": 1.6,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 96.8,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        }
+      ]
+    },
+    "MBON": {
+      "n_spikes": 718664,
+      "resolvable": true,
+      "mean_rate_hz": 25.6373,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 2.468,
+          "median": 1.597,
+          "max": 10.462,
+          "f_at_max_hz": 0.2
+        },
+        "2-20 Hz": {
+          "mean": 0.571,
+          "median": 0.535,
+          "max": 1.144,
+          "f_at_max_hz": 2.6
+        },
+        "20-100 Hz": {
+          "mean": 0.437,
+          "median": 0.42,
+          "max": 0.791,
+          "f_at_max_hz": 94.3
+        },
+        "100-250 Hz": {
+          "mean": 0.83,
+          "median": 0.737,
+          "max": 43.051,
+          "f_at_max_hz": 142.9
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.904,
+        "4-8": 0.654,
+        "8-13": 0.536,
+        "13-20": 0.453
+      },
+      "inband_power_factor": 0.571,
+      "inband_gain_sqrt": 0.755,
+      "poisson_ref_inband": 0.995,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 333.3,
+          "s_n": 255.6,
+          "grid_period_steps": "6"
+        },
+        {
+          "f_hz": 428.6,
+          "s_n": 51.6,
+          "grid_period_steps": "14/3"
+        },
+        {
+          "f_hz": 285.7,
+          "s_n": 51.1,
+          "grid_period_steps": "7"
+        },
+        {
+          "f_hz": 142.9,
+          "s_n": 43.1,
+          "grid_period_steps": "14"
+        }
+      ]
+    },
+    "DAN": {
+      "n_spikes": 18065,
+      "resolvable": true,
+      "mean_rate_hz": 0.182,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 0.637,
+          "median": 0.627,
+          "max": 0.759,
+          "f_at_max_hz": 0.7
+        },
+        "2-20 Hz": {
+          "mean": 0.589,
+          "median": 0.582,
+          "max": 0.86,
+          "f_at_max_hz": 11.0
+        },
+        "20-100 Hz": {
+          "mean": 0.958,
+          "median": 0.937,
+          "max": 1.826,
+          "f_at_max_hz": 70.4
+        },
+        "100-250 Hz": {
+          "mean": 0.981,
+          "median": 0.972,
+          "max": 1.553,
+          "f_at_max_hz": 159.8
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.624,
+        "4-8": 0.602,
+        "8-13": 0.571,
+        "13-20": 0.584
+      },
+      "inband_power_factor": 0.589,
+      "inband_gain_sqrt": 0.767,
+      "poisson_ref_inband": 0.993,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 159.8,
+          "s_n": 1.6,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 300.9,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 153.4,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 132.1,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        }
+      ]
+    },
+    "_scalp": {
+      "band_fraction": {
+        "0.2-2 Hz": 0.0053,
+        "2-20 Hz": 0.0693,
+        "20-100 Hz": 0.3205,
+        "100-250 Hz": 0.605
+      },
+      "band_rms_uv": {
+        "0.2-2 Hz": 0.0073,
+        "2-20 Hz": 0.0262,
+        "20-100 Hz": 0.0564,
+        "100-250 Hz": 0.0775
+      }
+    }
+  },
+  "resid·63": {
+    "ALPN": {
+      "n_spikes": 19717134,
+      "resolvable": true,
+      "mean_rate_hz": 99.3006,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 2.232,
+          "median": 1.642,
+          "max": 6.391,
+          "f_at_max_hz": 0.2
+        },
+        "2-20 Hz": {
+          "mean": 0.282,
+          "median": 0.22,
+          "max": 0.866,
+          "f_at_max_hz": 2.0
+        },
+        "20-100 Hz": {
+          "mean": 0.107,
+          "median": 0.101,
+          "max": 0.218,
+          "f_at_max_hz": 98.7
+        },
+        "100-250 Hz": {
+          "mean": 3.373,
+          "median": 0.253,
+          "max": 2984.438,
+          "f_at_max_hz": 200.0
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.652,
+        "4-8": 0.375,
+        "8-13": 0.229,
+        "13-20": 0.159
+      },
+      "inband_power_factor": 0.282,
+      "inband_gain_sqrt": 0.531,
+      "poisson_ref_inband": 1.017,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 200.0,
+          "s_n": 2984.4,
+          "grid_period_steps": "10"
+        },
+        {
+          "f_hz": 400.0,
+          "s_n": 2722.7,
+          "grid_period_steps": "5"
+        },
+        {
+          "f_hz": 333.3,
+          "s_n": 163.5,
+          "grid_period_steps": "6"
+        },
+        {
+          "f_hz": 428.6,
+          "s_n": 50.0,
+          "grid_period_steps": "14/3"
+        }
+      ]
+    },
+    "Kenyon_Cell": {
+      "n_spikes": 20330690,
+      "resolvable": true,
+      "mean_rate_hz": 17.1915,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 0.635,
+          "median": 0.643,
+          "max": 0.765,
+          "f_at_max_hz": 1.1
+        },
+        "2-20 Hz": {
+          "mean": 0.618,
+          "median": 0.604,
+          "max": 1.061,
+          "f_at_max_hz": 6.7
+        },
+        "20-100 Hz": {
+          "mean": 0.928,
+          "median": 0.922,
+          "max": 1.625,
+          "f_at_max_hz": 82.2
+        },
+        "100-250 Hz": {
+          "mean": 0.989,
+          "median": 0.979,
+          "max": 1.512,
+          "f_at_max_hz": 172.7
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.591,
+        "4-8": 0.631,
+        "8-13": 0.591,
+        "13-20": 0.637
+      },
+      "inband_power_factor": 0.618,
+      "inband_gain_sqrt": 0.786,
+      "poisson_ref_inband": 0.997,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 400.0,
+          "s_n": 6.9,
+          "grid_period_steps": "5"
+        },
+        {
+          "f_hz": 172.7,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 348.6,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 283.3,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        }
+      ]
+    },
+    "MBON": {
+      "n_spikes": 722753,
+      "resolvable": true,
+      "mean_rate_hz": 25.7831,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 2.281,
+          "median": 1.467,
+          "max": 11.163,
+          "f_at_max_hz": 0.2
+        },
+        "2-20 Hz": {
+          "mean": 0.588,
+          "median": 0.517,
+          "max": 1.083,
+          "f_at_max_hz": 2.1
+        },
+        "20-100 Hz": {
+          "mean": 0.435,
+          "median": 0.42,
+          "max": 0.809,
+          "f_at_max_hz": 98.6
+        },
+        "100-250 Hz": {
+          "mean": 0.824,
+          "median": 0.727,
+          "max": 44.089,
+          "f_at_max_hz": 142.9
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.92,
+        "4-8": 0.711,
+        "8-13": 0.572,
+        "13-20": 0.434
+      },
+      "inband_power_factor": 0.588,
+      "inband_gain_sqrt": 0.767,
+      "poisson_ref_inband": 0.987,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 333.3,
+          "s_n": 306.2,
+          "grid_period_steps": "6"
+        },
+        {
+          "f_hz": 285.7,
+          "s_n": 54.4,
+          "grid_period_steps": "7"
+        },
+        {
+          "f_hz": 428.6,
+          "s_n": 50.0,
+          "grid_period_steps": "14/3"
+        },
+        {
+          "f_hz": 142.9,
+          "s_n": 44.1,
+          "grid_period_steps": "14"
+        }
+      ]
+    },
+    "DAN": {
+      "n_spikes": 18137,
+      "resolvable": true,
+      "mean_rate_hz": 0.1827,
+      "bands": {
+        "0.2-2 Hz": {
+          "mean": 0.643,
+          "median": 0.632,
+          "max": 0.714,
+          "f_at_max_hz": 1.2
+        },
+        "2-20 Hz": {
+          "mean": 0.596,
+          "median": 0.596,
+          "max": 0.868,
+          "f_at_max_hz": 5.4
+        },
+        "20-100 Hz": {
+          "mean": 0.955,
+          "median": 0.918,
+          "max": 1.765,
+          "f_at_max_hz": 70.6
+        },
+        "100-250 Hz": {
+          "mean": 0.98,
+          "median": 0.973,
+          "max": 1.492,
+          "f_at_max_hz": 150.9
+        }
+      },
+      "inband_subbands": {
+        "2-4": 0.641,
+        "4-8": 0.62,
+        "8-13": 0.58,
+        "13-20": 0.58
+      },
+      "inband_power_factor": 0.596,
+      "inband_gain_sqrt": 0.772,
+      "poisson_ref_inband": 0.987,
+      "est_ok": true,
+      "top_lines": [
+        {
+          "f_hz": 329.7,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 258.9,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 150.9,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        },
+        {
+          "f_hz": 295.5,
+          "s_n": 1.5,
+          "grid_period_steps": null
+        }
+      ]
+    },
+    "_scalp": {
+      "band_fraction": {
+        "0.2-2 Hz": 0.0056,
+        "2-20 Hz": 0.0783,
+        "20-100 Hz": 0.3519,
+        "100-250 Hz": 0.5642
+      },
+      "band_rms_uv": {
+        "0.2-2 Hz": 0.0072,
+        "2-20 Hz": 0.0268,
+        "20-100 Hz": 0.0569,
+        "100-250 Hz": 0.072
+      }
+    }
+  },
+  "_cadence": {
+    "dt_ms": 0.5,
+    "tol_hz_main": 0.2,
+    "chance_rate_main": 0.0375,
+    "n_top_lines_main": 72,
+    "main_real_lines_count_power_fraction": [
+      35,
+      1.0,
+      1.0
+    ],
+    "n_top_lines_controls": 36,
+    "controls_real_lines_count_power_fraction": [
+      27,
+      0.741,
+      0.964
+    ],
+    "non_grid_real_lines_main": [],
+    "non_grid_real_lines_controls": [
+      {
+        "f_hz": 442.0,
+        "s_n": 28.0,
+        "grid_period_steps": null,
+        "src": "cs1 ctl/DAN"
+      },
+      {
+        "f_hz": 225.7,
+        "s_n": 22.3,
+        "grid_period_steps": null,
+        "src": "cs1 ctl/DAN"
+      },
+      {
+        "f_hz": 331.0,
+        "s_n": 21.2,
+        "grid_period_steps": null,
+        "src": "cs1 ctl/DAN"
+      },
+      {
+        "f_hz": 331.1,
+        "s_n": 20.6,
+        "grid_period_steps": null,
+        "src": "cs10 naive1/DAN"
+      },
+      {
+        "f_hz": 223.1,
+        "s_n": 19.5,
+        "grid_period_steps": null,
+        "src": "cs10 naive1/DAN"
+      },
+      {
+        "f_hz": 441.8,
+        "s_n": 19.0,
+        "grid_period_steps": null,
+        "src": "cs10 naive1/DAN"
+      },
+      {
+        "f_hz": 249.6,
+        "s_n": 14.3,
+        "grid_period_steps": null,
+        "src": "cs11 lock42/ALPN"
+      }
+    ],
+    "max_non_grid_line_sn_main": 1.7,
+    "grid_line_families_hz": {
+      "200.0": 3128.4,
+      "400.0": 2722.7,
+      "333.3": 1202.6,
+      "333.4": 686.5,
+      "399.8": 65.4,
+      "285.7": 54.4,
+      "428.6": 53.9,
+      "142.9": 44.1,
+      "143.0": 23.4,
+      "143.1": 21.6,
+      "111.0": 21.4,
+      "111.1": 20.7,
+      "352.8": 1.4
+    },
+    "controls": {
+      "cs1 ctl": {
+        "Kenyon_Cell": {
+          "n_samples": 6000,
+          "mean_rate_hz": 22.917,
+          "top_lines": [
+            {
+              "f_hz": 333.3,
+              "s_n": 1202.6,
+              "grid_period_steps": "6"
+            },
+            {
+              "f_hz": 329.3,
+              "s_n": 2.2,
+              "grid_period_steps": null
+            },
+            {
+              "f_hz": 144.7,
+              "s_n": 2.0,
+              "grid_period_steps": null
+            },
+            {
+              "f_hz": 337.3,
+              "s_n": 2.0,
+              "grid_period_steps": null
+            }
+          ]
+        },
+        "MBON": {
+          "n_samples": 6000,
+          "mean_rate_hz": 17.738,
+          "top_lines": [
+            {
+              "f_hz": 200.0,
+              "s_n": 114.0,
+              "grid_period_steps": "10"
+            },
+            {
+              "f_hz": 400.0,
+              "s_n": 77.0,
+              "grid_period_steps": "5"
+            },
+            {
+              "f_hz": 333.3,
+              "s_n": 34.7,
+              "grid_period_steps": "6"
+            },
+            {
+              "f_hz": 143.0,
+              "s_n": 23.4,
+              "grid_period_steps": "14"
+            }
+          ]
+        },
+        "DAN": {
+          "n_samples": 6000,
+          "mean_rate_hz": 1.182,
+          "top_lines": [
+            {
+              "f_hz": 442.0,
+              "s_n": 28.0,
+              "grid_period_steps": null
+            },
+            {
+              "f_hz": 225.7,
+              "s_n": 22.3,
+              "grid_period_steps": null
+            },
+            {
+              "f_hz": 111.0,
+              "s_n": 21.4,
+              "grid_period_steps": "18"
+            },
+            {
+              "f_hz": 331.0,
+              "s_n": 21.2,
+              "grid_period_steps": null
+            }
+          ]
+        }
+      },
+      "cs10 naive1": {
+        "Kenyon_Cell": {
+          "n_samples": 4500,
+          "mean_rate_hz": 25.113,
+          "top_lines": [
+            {
+              "f_hz": 333.3,
+              "s_n": 1116.7,
+              "grid_period_steps": "6"
+            },
+            {
+              "f_hz": 330.2,
+              "s_n": 3.0,
+              "grid_period_steps": null
+            },
+            {
+              "f_hz": 336.4,
+              "s_n": 1.8,
+              "grid_period_steps": null
+            },
+            {
+              "f_hz": 138.2,
+              "s_n": 1.7,
+              "grid_period_steps": null
+            }
+          ]
+        },
+        "MBON": {
+          "n_samples": 4500,
+          "mean_rate_hz": 18.225,
+          "top_lines": [
+            {
+              "f_hz": 200.0,
+              "s_n": 125.8,
+              "grid_period_steps": "10"
+            },
+            {
+              "f_hz": 400.0,
+              "s_n": 73.7,
+              "grid_period_steps": "5"
+            },
+            {
+              "f_hz": 333.3,
+              "s_n": 33.5,
+              "grid_period_steps": "6"
+            },
+            {
+              "f_hz": 143.1,
+              "s_n": 21.6,
+              "grid_period_steps": "14"
+            }
+          ]
+        },
+        "DAN": {
+          "n_samples": 4500,
+          "mean_rate_hz": 1.575,
+          "top_lines": [
+            {
+              "f_hz": 111.1,
+              "s_n": 20.7,
+              "grid_period_steps": "18"
+            },
+            {
+              "f_hz": 331.1,
+              "s_n": 20.6,
+              "grid_period_steps": null
+            },
+            {
+              "f_hz": 223.1,
+              "s_n": 19.5,
+              "grid_period_steps": null
+            },
+            {
+              "f_hz": 441.8,
+              "s_n": 19.0,
+              "grid_period_steps": null
+            }
+          ]
+        }
+      },
+      "cs11 lock42": {
+        "ALPN": {
+          "n_samples": 20000,
+          "mean_rate_hz": 19.355,
+          "top_lines": [
+            {
+              "f_hz": 285.7,
+              "s_n": 44.1,
+              "grid_period_steps": "7"
+            },
+            {
+              "f_hz": 142.9,
+              "s_n": 39.6,
+              "grid_period_steps": "14"
+            },
+            {
+              "f_hz": 428.6,
+              "s_n": 36.0,
+              "grid_period_steps": "14/3"
+            },
+            {
+              "f_hz": 249.6,
+              "s_n": 14.3,
+              "grid_period_steps": null
+            }
+          ]
+        },
+        "Kenyon_Cell": {
+          "n_samples": 20000,
+          "mean_rate_hz": 6.975,
+          "top_lines": [
+            {
+              "f_hz": 333.4,
+              "s_n": 686.5,
+              "grid_period_steps": "6"
+            },
+            {
+              "f_hz": 336.8,
+              "s_n": 2.4,
+              "grid_period_steps": null
+            },
+            {
+              "f_hz": 93.4,
+              "s_n": 1.9,
+              "grid_period_steps": null
+            },
+            {
+              "f_hz": 120.0,
+              "s_n": 1.6,
+              "grid_period_steps": null
+            }
+          ]
+        },
+        "MBON": {
+          "n_samples": 20000,
+          "mean_rate_hz": 4.882,
+          "top_lines": [
+            {
+              "f_hz": 399.8,
+              "s_n": 65.4,
+              "grid_period_steps": "5"
+            },
+            {
+              "f_hz": 428.6,
+              "s_n": 44.5,
+              "grid_period_steps": "14/3"
+            },
+            {
+              "f_hz": 333.4,
+              "s_n": 34.2,
+              "grid_period_steps": "6"
+            },
+            {
+              "f_hz": 200.0,
+              "s_n": 19.4,
+              "grid_period_steps": "10"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "_summary": {
+    "n_dense_pool_states": 18,
+    "n_pool_state_pairs": 9,
+    "inband_power_factor_range": [
+      0.28,
+      0.77
+    ],
+    "inband_gain_sqrt_range": [
+      0.53,
+      0.88
+    ],
+    "inband_subband_max": 0.92,
+    "n_inband_cells_ge_poisson": 0,
+    "scalp_inband_fraction": [
+      0.069,
+      0.249
+    ],
+    "scalp_sub2Hz_fraction": [
+      0.0053,
+      0.0374
+    ],
+    "scalp_above20Hz_fraction": [
+      0.7135,
+      0.9254
+    ],
+    "pairs": {
+      "ALPN·qlock": {
+        "n_seeds": 2,
+        "inband_power_factor": [
+          0.57,
+          0.59
+        ],
+        "inband_gain_sqrt": [
+          0.76,
+          0.77
+        ],
+        "inband_subband_max": 0.891,
+        "inband_max_bin": 1.23,
+        "slow_0.2_2Hz_mean": [
+          1.79,
+          1.93
+        ],
+        "mid_20_100Hz_mean": [
+          0.52,
+          0.53
+        ],
+        "comb_100_250Hz_max_bin": 38.3
+      },
+      "ALPN·hlock": {
+        "n_seeds": 2,
+        "inband_power_factor": [
+          0.31,
+          0.32
+        ],
+        "inband_gain_sqrt": [
+          0.56,
+          0.57
+        ],
+        "inband_subband_max": 0.777,
+        "inband_max_bin": 1.33,
+        "slow_0.2_2Hz_mean": [
+          2.2,
+          2.23
+        ],
+        "mid_20_100Hz_mean": [
+          0.11,
+          0.12
+        ],
+        "comb_100_250Hz_max_bin": 232.6
+      },
+      "ALPN·resid": {
+        "n_seeds": 2,
+        "inband_power_factor": [
+          0.28,
+          0.29
+        ],
+        "inband_gain_sqrt": [
+          0.53,
+          0.54
+        ],
+        "inband_subband_max": 0.698,
+        "inband_max_bin": 1.13,
+        "slow_0.2_2Hz_mean": [
+          2.23,
+          2.29
+        ],
+        "mid_20_100Hz_mean": [
+          0.11,
+          0.11
+        ],
+        "comb_100_250Hz_max_bin": 3128.4
+      },
+      "KC·hlock": {
+        "n_seeds": 2,
+        "inband_power_factor": [
+          0.75,
+          0.77
+        ],
+        "inband_gain_sqrt": [
+          0.86,
+          0.88
+        ],
+        "inband_subband_max": 0.827,
+        "inband_max_bin": 1.05,
+        "slow_0.2_2Hz_mean": [
+          0.8,
+          0.89
+        ],
+        "mid_20_100Hz_mean": [
+          0.97,
+          0.97
+        ],
+        "comb_100_250Hz_max_bin": 1.5
+      },
+      "KC·resid": {
+        "n_seeds": 2,
+        "inband_power_factor": [
+          0.6,
+          0.62
+        ],
+        "inband_gain_sqrt": [
+          0.77,
+          0.79
+        ],
+        "inband_subband_max": 0.637,
+        "inband_max_bin": 1.06,
+        "slow_0.2_2Hz_mean": [
+          0.59,
+          0.64
+        ],
+        "mid_20_100Hz_mean": [
+          0.92,
+          0.93
+        ],
+        "comb_100_250Hz_max_bin": 1.6
+      },
+      "MBON·hlock": {
+        "n_seeds": 2,
+        "inband_power_factor": [
+          0.58,
+          0.58
+        ],
+        "inband_gain_sqrt": [
+          0.76,
+          0.76
+        ],
+        "inband_subband_max": 0.628,
+        "inband_max_bin": 0.85,
+        "slow_0.2_2Hz_mean": [
+          0.58,
+          0.61
+        ],
+        "mid_20_100Hz_mean": [
+          0.77,
+          0.77
+        ],
+        "comb_100_250Hz_max_bin": 1.7
+      },
+      "MBON·resid": {
+        "n_seeds": 2,
+        "inband_power_factor": [
+          0.57,
+          0.59
+        ],
+        "inband_gain_sqrt": [
+          0.76,
+          0.77
+        ],
+        "inband_subband_max": 0.92,
+        "inband_max_bin": 1.14,
+        "slow_0.2_2Hz_mean": [
+          2.28,
+          2.47
+        ],
+        "mid_20_100Hz_mean": [
+          0.43,
+          0.44
+        ],
+        "comb_100_250Hz_max_bin": 44.1
+      },
+      "DAN·hlock": {
+        "n_seeds": 2,
+        "inband_power_factor": [
+          0.61,
+          0.62
+        ],
+        "inband_gain_sqrt": [
+          0.78,
+          0.79
+        ],
+        "inband_subband_max": 0.654,
+        "inband_max_bin": 0.86,
+        "slow_0.2_2Hz_mean": [
+          0.68,
+          0.7
+        ],
+        "mid_20_100Hz_mean": [
+          0.95,
+          0.96
+        ],
+        "comb_100_250Hz_max_bin": 1.6
+      },
+      "DAN·resid": {
+        "n_seeds": 2,
+        "inband_power_factor": [
+          0.59,
+          0.6
+        ],
+        "inband_gain_sqrt": [
+          0.77,
+          0.77
+        ],
+        "inband_subband_max": 0.641,
+        "inband_max_bin": 0.87,
+        "slow_0.2_2Hz_mean": [
+          0.64,
+          0.64
+        ],
+        "mid_20_100Hz_mean": [
+          0.95,
+          0.96
+        ],
+        "comb_100_250Hz_max_bin": 1.6
+      }
+    },
+    "unseal_requirement_x": [
+      5.0,
+      78.0
+    ]
+  }
+}
